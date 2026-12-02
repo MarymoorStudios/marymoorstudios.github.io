@@ -93,7 +93,7 @@ Class Sip
   </h1>
 
   <div class="facts text-secondary">
-    <dl><dt>Namespace</dt><dd><a class="xref" href="MarymoorStudios.html">MarymoorStudios</a>.<a class="xref" href="MarymoorStudios.Core.html">Core</a>.<a class="xref" href="MarymoorStudios.Core.Promises.html">Promises</a></dd></dl>
+    <dl><dt>Namespace</dt><dd><span class="xref">MarymoorStudios</span>.<a class="xref" href="MarymoorStudios.Core.html">Core</a>.<a class="xref" href="MarymoorStudios.Core.Promises.html">Promises</a></dd></dl>
   <dl><dt>Assembly</dt><dd>MarymoorStudios.Core.Promises.dll</dd></dl>
   </div>
 
@@ -152,24 +152,24 @@ Class Sip
 
   <h2 id="MarymoorStudios_Core_Promises_Sip_remarks">Remarks</h2>
   <div class="markdown level0 remarks"><p>
-            A Software Isolated Process (SIP) is a single-threaded container that logically encapsulates a
-            collection of concurrent (but not parallel) activities.  A SIP may only execute on a single thread at a time,
-            but at certain points (aka top-of-turn) it can be moved between threads (as all program state is known to be
-            in the heap).
-            </p>
-            <p>
-            Being single-threaded, all computation within a SIP does not need locks, and is free from race
-            conditions.
-            </p>
-            <p>
-            Computations running within a SIP can communicate with other SIP, either in the same process, in
-            another process on the same machine, or on another machine, by using non-blocking Remote Procedure Calls
-            (such as through Promise-based RPC).
-            </p>
-            <p>
-            Once created, a SIP can be run until either: 
+A Software Isolated Process (SIP) is a single-threaded container that logically encapsulates a
+collection of concurrent (but not parallel) activities.  A SIP may only execute on a single thread at a time,
+but at certain points (aka top-of-turn) it can be moved between threads (as all program state is known to be
+in the heap).
+</p>
+<p>
+Being single-threaded, all computation within a SIP does not need locks, and is free from race
+conditions.
+</p>
+<p>
+Computations running within a SIP can communicate with other SIP, either in the same process, in
+another process on the same machine, or on another machine, by using non-blocking Remote Procedure Calls
+(such as through Promise-based RPC).
+</p>
+<p>
+Once created, a SIP can be run until either: 
 <ol><li>The completion of a root computation (e.g. an AsyncMain function).</li><li>The SIP's progress is blocked on IO (including timers).</li></ol>
-            
+
 </div>
 
 
